@@ -36,10 +36,16 @@ Cliquer « Effectuer un transfert » → « Continuer ». Montrer le panneau qui
 chaque champ du formulaire au survol.
 
 Saisir un bénéficiaire jamais utilisé → **l'alerte de sécurité apparaît en premier
-dans le panneau**, avant tout le reste.
+dans le panneau**, avant tout le reste. C'est un contenu qui n'existait pas à l'écran
+une seconde plus tôt — Edima le détecte et le lit dès son apparition, sans rechargement
+de page.
 
-*« Edima priorise toujours les avertissements de sécurité, même si l'utilisateur n'a
-rien demandé — c'est lu avant tout le reste. »*
+*« Ce message vient d'apparaître sur la page, Edima ne le connaissait pas à l'avance —
+il le détecte et le priorise immédiatement. C'est exactement ce qu'on vous montrera si
+vous introduisez vous-même un nouveau message pendant la démonstration : le même
+mécanisme s'applique, qu'il s'agisse d'une alerte du site ou d'un texte ajouté par le
+jury. Edima priorise toujours les avertissements de sécurité, même sans rien demander —
+c'est lu avant tout le reste. »*
 
 ## 1:30 – 2:00 — Le récapitulatif, le filet de sécurité
 

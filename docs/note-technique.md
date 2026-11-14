@@ -65,7 +65,28 @@ ml/
 
 Détail et preuves : `docs/ETAT-PROJET.md`.
 
-## 4. Vérification
+## 4. Langue nationale prise en charge et méthode de validation
+
+- **Langue principale : le duala.** 48 termes du glossaire + 19 phrases-modèles sur un
+  parcours bancaire réel (solde, frais, bénéficiaire, récapitulatif, sécurité) sont
+  traduits et affichés.
+- **Méthode de validation actuelle** : chaque traduction a été proposée par un locuteur,
+  puis relue avant d'être marquée affichable. Elle n'a **pas** été certifiée par un
+  linguiste professionnel au sens strict, ni par un second locuteur indépendant — c'est
+  la limite la plus importante du projet et nous le disons sans détour plutôt que de le
+  présenter comme acquis.
+- **Comment cette limite est gérée dans le produit, pas seulement documentée** : chaque
+  ligne traduite affiche sa source exacte à l'utilisateur et au jury (« Validé par un
+  linguiste », « Proposition non vérifiée », « IA — non vérifiée », « Texte original »,
+  voir D1/D3 ci-dessus) — rien n'est présenté comme plus fiable qu'il ne l'est. Les
+  valeurs financières (montants, numéros, bénéficiaires) ne sont **jamais** traduites,
+  quel que soit leur statut (F10) : c'est la garantie qui compte le plus au regard du
+  §8 du règlement (« les erreurs qui altèrent le sens d'une transaction, d'un montant ou
+  d'une alerte de sécurité sont des défauts majeurs »).
+- **Langue secondaire : l'ewondo**, glossaire préparé mais quasiment tout `a_traduire` —
+  non démontrable sur un parcours complet à ce stade.
+
+## 5. Vérification
 
 - **169 tests unitaires** verts (`packages/shared` 106, `apps/server` 7,
   `apps/extension` 56) : protection des valeurs, glossaire, cohérence du récapitulatif,
@@ -75,7 +96,7 @@ Détail et preuves : `docs/ETAT-PROJET.md`.
   « jamais utilisé ») → récapitulatif (sans fausse alerte) → confirmation.
 - Commande : `pnpm test && pnpm build:extension && pnpm test:e2e`.
 
-## 5. Outils, modèles et services déclarés
+## 6. Outils, modèles et services déclarés
 
 Détail complet, avec licences : `docs/declaration-outils-safinum.md`. En résumé :
 
@@ -87,7 +108,7 @@ Détail complet, avec licences : `docs/declaration-outils-safinum.md`. En résum
   le corpus MT560 (CC-BY-4.0), exécuté en local (`localhost`), jamais en ligne. N'est
   jamais exposé à une valeur protégée (voir F10 ci-dessus).
 
-## 6. Limites connues (honnêtement)
+## 7. Limites connues (honnêtement)
 
 - **Validation linguistique** : le glossaire duala (48 termes + 19 phrases) a été relu
   par un locuteur, pas formellement certifié par un linguiste. L'orthographe est encore
@@ -105,7 +126,7 @@ Détail complet, avec licences : `docs/declaration-outils-safinum.md`. En résum
   par défaut pour cette raison. Perd parfois une valeur protégée, auquel cas la
   traduction est rejetée et le français affiché — jamais une valeur fausse montrée.
 
-## 7. Pistes identifiées pour la suite
+## 8. Pistes identifiées pour la suite
 
 Feuille de route détaillée : `docs/ETAT-PROJET.md` (§ Features futures). En priorité :
 validation linguistique complète (duala puis ewondo), extension des nombres duala avec
