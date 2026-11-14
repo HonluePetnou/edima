@@ -11,8 +11,8 @@ export interface TranslatedLine {
   /** "ia" (F9) means: matched neither the glossary nor a template phrase,
    * and the fallback server's response survived F10's value check. Shown
    * with a "non vérifié" badge (D1) — never treated as validated. */
-  /** "a_valider": a speaker's proposed translation still awaiting linguist
-   * review — shown, but always labelled as such, never as validated. */
+  /** "a_valider": an unverified proposed form, from a speaker or a source;
+   * shown with a proposal badge, never treated as validated. */
   source: 'glossaire' | 'phrase_modele' | 'a_valider' | 'ia' | 'original';
   /** F4: the amount in words, when this line is (or contains) an FCFA amount. */
   spokenAmount?: string;

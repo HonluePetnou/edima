@@ -10,6 +10,7 @@ ml/data/
 ml/models/
 ml/out/
 ml/experiments/tts-dataset/
+tmp/
 __pycache__/
 *.pyc
 *.safetensors

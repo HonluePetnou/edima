@@ -46,8 +46,8 @@ export function fillTemplate(template: TemplatePhrase, values: Record<string, st
 }
 
 /**
- * A translation is shown once it is at least "a_valider" (proposed by a
- * speaker, awaiting linguist review). Callers MUST label "a_valider" as such
+ * A translation is shown once it is at least "a_valider" (a proposal awaiting
+ * speaker or linguist review). Callers MUST label "a_valider" as such
  * — never as validated (D1/D3). "a_traduire" always falls back to French.
  */
 export function isShownTranslation(status: string | null | undefined): status is 'valide' | 'a_valider' {

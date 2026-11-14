@@ -6,7 +6,7 @@ import type { TranslatedLine } from '../../utils/messages';
 const BADGES: Record<TranslatedLine['source'], { label: string; icon: IconName }> = {
   glossaire: { label: 'Validé par un linguiste', icon: 'check-circle' },
   phrase_modele: { label: 'Phrase modèle validée', icon: 'check-circle' },
-  a_valider: { label: 'Traduction à valider', icon: 'alert' },
+  a_valider: { label: 'Proposition non vérifiée', icon: 'alert' },
   ia: { label: 'IA — non vérifiée', icon: 'help' },
   original: { label: 'Texte original (français)', icon: 'info' },
 };

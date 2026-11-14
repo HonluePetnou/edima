@@ -6,9 +6,12 @@ import type { LanguageCode } from '../../utils/messages';
 
 export const SPEECH_RATES = [1, 0.85, 0.7] as const;
 
+// Duala first: it's the language with real glossary coverage today (48
+// termes + 19 phrases validés) — ewondo is still almost entirely
+// a_traduire, see docs/ETAT-PROJET.md.
 export const LANGUAGE_OPTIONS: PillMenuOption<LanguageCode>[] = [
-  { value: 'ewo', short: 'EWO (Ewondo)', label: 'Ewondo', sublabel: 'EWO' },
   { value: 'dua', short: 'DUA (Duala)', label: 'Duala', sublabel: 'DUA' },
+  { value: 'ewo', short: 'EWO (Ewondo)', label: 'Ewondo', sublabel: 'EWO' },
 ];
 
 export const RATE_OPTIONS: PillMenuOption<number>[] = [

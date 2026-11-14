@@ -224,7 +224,7 @@ export function TransparencyView(ctx: ViewContext) {
   const count = (s: TranslatedLine['source']) => ctx.lines.filter((l) => l.source === s).length;
   const rows: { source: TranslatedLine['source']; text: string }[] = [
     { source: 'glossaire', text: 'Un linguiste a vérifié ce mot ou cette phrase.' },
-    { source: 'a_valider', text: 'Traduction proposée par un locuteur, pas encore relue par un linguiste.' },
+    { source: 'a_valider', text: 'Forme proposée à partir d’une source documentaire ; elle reste à vérifier par un locuteur ou un linguiste.' },
     { source: 'ia', text: 'Traduit par une intelligence artificielle. Peut contenir des erreurs.' },
     { source: 'original', text: 'Pas encore de traduction : Edima montre le français de la banque.' },
   ];

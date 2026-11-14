@@ -646,5 +646,149 @@
     "dua": null,
     "ewo_status": "a_traduire",
     "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_franc",
+    "category": "finances",
+    "fr": "franc",
+    "ewo": "sinin",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_argent",
+    "category": "finances",
+    "fr": "argent",
+    "ewo": "Silba",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_monnaie_50_centimes",
+    "category": "finances",
+    "fr": "50 centimes",
+    "ewo": "Silfen",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_dua_centime",
+    "category": "finances",
+    "fr": "centime",
+    "ewo": null,
+    "dua": "kapa",
+    "ewo_status": "a_traduire",
+    "dua_status": "a_valider"
+  },
+  {
+    "id": "source_ewo_marchandise",
+    "category": "finances",
+    "fr": "marchandise",
+    "ewo": "bisa",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_cent",
+    "category": "finances",
+    "fr": "cent",
+    "ewo": "net",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_echanger",
+    "category": "finances",
+    "fr": "échanger",
+    "ewo": "folan",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_monnaie",
+    "category": "finances",
+    "fr": "monnaie",
+    "ewo": "mvakuma",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_salaire",
+    "category": "finances",
+    "fr": "salaire",
+    "ewo": "suk",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_profit",
+    "category": "finances",
+    "fr": "profit",
+    "ewo": "mfi",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_ewo_vendre",
+    "category": "finances",
+    "fr": "vendre",
+    "ewo": "kuan",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_dua_banque",
+    "category": "finances",
+    "fr": "banque",
+    "ewo": null,
+    "dua": "bank",
+    "ewo_status": "a_traduire",
+    "dua_status": "a_valider"
+  },
+  {
+    "id": "source_ewo_acheter",
+    "category": "finances",
+    "fr": "acheter",
+    "ewo": "kus",
+    "dua": null,
+    "ewo_status": "a_valider",
+    "dua_status": "a_traduire"
+  },
+  {
+    "id": "source_dua_revenu",
+    "category": "finances",
+    "fr": "revenu",
+    "ewo": null,
+    "dua": "mukwélán",
+    "ewo_status": "a_traduire",
+    "dua_status": "a_valider"
+  },
+  {
+    "id": "source_dua_rembourser",
+    "category": "finances",
+    "fr": "rembourser",
+    "ewo": null,
+    "dua": "sáwa",
+    "ewo_status": "a_traduire",
+    "dua_status": "a_valider"
+  },
+  {
+    "id": "source_dua_remise_dette",
+    "category": "finances",
+    "fr": "remise de dette",
+    "ewo": null,
+    "dua": "malakako",
+    "ewo_status": "a_traduire",
+    "dua_status": "a_valider"
   }
 ]
